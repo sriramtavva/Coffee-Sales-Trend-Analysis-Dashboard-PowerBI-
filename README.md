@@ -28,7 +28,11 @@ This dashboard presents key sales metrics such as Total Sales, Total Orders, and
 1. Implement a calendar map filter that dynamically adjusts based on the selected month slicer
 2. Implement tooltips to display Total sales, quantity sold, and Total orders metrics on the visual
 3. Visualize total sales by location with MoM increase or decrease based on the filter selections
-4.       
+4. Visualize daily sales for the selected month using a line chart by highlighting bars exceeding or falling below average sales to identify exceptional sales days
+5. Analyze sales by product category and type to identify their contributions to overall sales                
+6. Visualize using a clustered bar chart by identifying the top 10 products based on sales volume
+7. Use a heat map to visualize sales patterns by days and hours; also implement a tooltip to display metrics such as total Sales, total Orders, and quantity over a specific weekday and hour
+        
   
    
    
