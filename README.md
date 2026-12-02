@@ -18,6 +18,28 @@ Analyze and compare sales performance across three NYC store locations
 Recommend actionable improvements to boost operational efficiency and customer experience.
 This dashboard presents key sales metrics such as Total Sales, Total Orders, and quantity also compares product performance across locations.
 
+# Problem Statement 
+### KPI's Requirments
+ 1. Calculate monthly total sales, track MoM growth or decline, and compare selected month sales with the previous month's sales
+ 2. Calculate monthly total orders, track MoM growth or decline in the number of orders, and compare selected month orders with the previous month's orders   
+ 3. Calculate total quantity sold each month, determine MOM growth or decline in the quantity sold, and compare the selected month's quantity sold with the previous month's quantity sold
+ 4. Compare weekday and weekend sales performance to identify differences in customer purchasing patterns
+### Charts Requirements
+1. Implement a calendar map filter that dynamically adjusts based on the selected month slicer
+2. Implement tooltips to display Total sales, quantity sold, and Total orders metrics on the visual
+3. Visualize total sales by location with MoM increase or decrease based on the filter selections
+4.       
+  
+   
+   
+
+
+
+
+
+
+
+
 
 
 
