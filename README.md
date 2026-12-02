@@ -1,6 +1,6 @@
 # Coffee-Sales-Trend-Analysis-Dashboard-PowerBI+SQL
 
-# Table of Contents
+# Table of Contents 
 1. Project Background
 2. Problem Statement
 3. Dataset Structure
@@ -158,9 +158,17 @@ Result:
 5. Top Popular Categories: Coffee on top with $64.79K, followed by Tea $46.24K and Bakery items $19.25K.
 
 
-# Dashboard
+# Power BI Dashboard
 ### Coffee Sales Analysis
-https://github.com/sriramtavva/Coffee-Sales-Trend-Analysis-Dashboard-PowerBI-/blob/main/Coffee%20Sales%20Analysis.png
+<img width="1537" height="867" alt="Coffee Sales Analysis" src="https://github.com/user-attachments/assets/08bf1ff1-74e8-4757-ac55-cbd8c94c2415" />
+
+### Coffee Trend Analysis
+<img width="1532" height="862" alt="Coffee Trend Analysis" src="https://github.com/user-attachments/assets/fc652bcf-ed2e-48c8-b827-50e1c0f4cadd" />
+ 
+
+
+
+
 
 
 
