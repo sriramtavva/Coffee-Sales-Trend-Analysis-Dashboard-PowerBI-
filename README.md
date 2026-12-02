@@ -37,7 +37,7 @@ This dashboard presents key sales metrics such as Total Sales, Total Orders, and
 The dataset consists of a single table with 149,116 records detailing customer transactions. Fields including transaction_id, trasaction_date,trasaction_time store_location, product_type, product_category, Sales, unit_price and transaction_qty.
 
  # SQL Analysis
-[Datasets Used](https://github.com/sriramtavva/Coffee-Sales-Trend-Analysis-Dashboard-PowerBI-/blob/main/SQL_Analysis.sql)
+[SQL Analysis(code)](https://github.com/sriramtavva/Coffee-Sales-Trend-Analysis-Dashboard-PowerBI-/blob/main/SQL_Analysis.sql)
   
  
  
