@@ -37,7 +37,21 @@ This dashboard presents key sales metrics such as Total Sales, Total Orders, and
 The dataset consists of a single table with 149,116 records detailing customer transactions. Fields including transaction_id, trasaction_date,trasaction_time store_location, product_type, product_category, Sales, unit_price and transaction_qty.
 
  # SQL Analysis
- ### sql 
+ ### Data Cleaning 
+ <img width="605" height="420" alt="image" src="https://github.com/user-attachments/assets/bba2f9a3-f41e-47b8-8e36-0c53fed6ef4b" />
+
+### 2) Total_sales,Total quanty,Total_orders
+<img width="606" height="473" alt="image" src="https://github.com/user-attachments/assets/deef922e-f95a-4471-96cb-44db00959926" />
+
+### 3) Total sales by store location
+<img width="607" height="536" alt="image" src="https://github.com/user-attachments/assets/0da75fe8-402a-4972-9e59-1ded69de8cb3" />
+
+### 4) Sales Analysis by Weekdays and Weekends by Month
+<img width="830" height="348" alt="image" src="https://github.com/user-attachments/assets/34c81844-a64b-444f-9bdf-c1c340e6d347" />
+
+
+
+
         
   
    
