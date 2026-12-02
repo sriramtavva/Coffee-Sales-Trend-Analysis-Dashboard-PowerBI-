@@ -32,6 +32,12 @@ This dashboard presents key sales metrics such as Total Sales, Total Orders, and
 5. Analyze sales by product category and type to identify their contributions to overall sales                
 6. Visualize using a clustered bar chart by identifying the top 10 products based on sales volume
 7. Use a heat map to visualize sales patterns by days and hours; also implement a tooltip to display metrics such as total Sales, total Orders, and quantity over a specific weekday and hour
+
+# Dataset Structure
+The dataset consists of a single table with 149,116 records detailing customer transactions. Fields including transaction_id, trasaction_date,trasaction_time store_location, product_type, product_category, Sales, unit_price and transaction_qty.
+
+ # SQL Analysis
+ ### sql 
         
   
    
