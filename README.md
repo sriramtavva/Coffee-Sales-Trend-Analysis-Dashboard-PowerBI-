@@ -6,7 +6,7 @@
 3. Dataset Structure
 4. [SQL Analysis](https://github.com/sriramtavva/Coffee-Sales-Trend-Analysis-Dashboard-PowerBI-/blob/main/SQL_Analysis.sql) 
 5. Insights and Analysis  
-7. Power BI Dashboard
+7. [Power BI Dashboard](https://app.powerbi.com/groups/me/reports/eed326f5-9a88-4bce-815a-6a68df355f84/905b54a5406f43b138ea?experience=power-bi)
 
 
 # Project Background
