@@ -4,7 +4,7 @@
 1. Project Background
 2. Problem Statement
 3. Dataset Structure
-4. SQL Analysis 
+4. [SQL Analysis](https://github.com/sriramtavva/Coffee-Sales-Trend-Analysis-Dashboard-PowerBI-/blob/main/SQL_Analysis.sql) 
 5. Insights and Analysis  
 7. Power BI Dashboard
 
