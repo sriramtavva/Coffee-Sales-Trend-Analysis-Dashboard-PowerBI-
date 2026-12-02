@@ -6,7 +6,6 @@
 3. Dataset Structure
 4. SQL Analysis 
 5. Insights and Analysis  
-6. Recommendations
 7. Power BI Dashboard
 
 
@@ -138,10 +137,29 @@ Result:
 
 <img width="233" height="195" alt="image" src="https://github.com/user-attachments/assets/c3df538b-3161-4e2b-8f34-e49def911274" />
 
+# Insights and Analysis
+
+### Detailed Sales Insights
+1. Sales by Month and Location:
+   - June: Highest revenue ($166K).
+   - January: Lowest revenue, potential for seasonal promotions.
+   - Barista Espresso is on top with  $91.41K in sales, followed by Brewed chai tea at $77.08K 
+
+3. Customer preference:
+   - Peak Hour: 10 AM.
+   - Lowest sales hour: 8 PM.
+   - Popular Coffee Type at 10 AM is Gourmet Brewed Coffee with $ 21 K.   
+
+### Findings 
+1. Total sales: $699K from 149K orders and a quantity 214470.
+2. Highest revenue Month: June ($166K sales), due to an increase in summer foot traffic.
+3. Top Store location: Hell's Kitchen $237K revenue.
+4. Top Product Type: Barista Espresso $91.41K sales.
+5. Top Popular Categories: Coffee on top with $64.79K, followed by Tea $46.24K and Bakery items $19.25K.
 
 
-
-
+# Dashboard
+### Coffee Sales Analysis
 
 
 
